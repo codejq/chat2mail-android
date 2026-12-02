@@ -10,7 +10,7 @@ adb shell settings put system screen_off_timeout 1800000
 for pkg in $(adb shell ime list -s | tr -d '\r' | cut -d/ -f1); do adb shell pm disable-user --user 0 "$pkg"; done
 shot() { sleep "${2:-3}"; adb exec-out screencap -p > "$OUT/$1.png"; }
 type_() { adb shell input text "$(echo "$1" | sed 's/ /%s/g')"; }
-home() { adb shell am start -n "$PKG/.MainActivity"; sleep 3; }
+home() { adb shell am start -f 0x10008000 -n "$PKG/.MainActivity"; sleep 3; }
 msg() { adb shell cmd notification post -S messaging --conversation "$1" --message "$2" "chat$RANDOM" "x"; sleep 4; }
 
 adb shell screenrecord --bit-rate 4000000 --time-limit 178 /sdcard/demo.mp4 &
