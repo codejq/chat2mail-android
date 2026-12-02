@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat2Mail – forward WhatsApp messages to email</title>
+<meta name="description" content="Open-source Android app that forwards WhatsApp messages to email by rules: contact, group, words, links.">
+<link rel="icon" href="icon.png">
+<style>
+  :root{--b:#13505B;--a:#F2A541;--t:#1C2530;--m:#5E6B78}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;color:var(--t);background:#F5F6F8;line-height:1.6}
+  header{background:var(--b);color:#fff;text-align:center;padding:56px 20px 64px}
+  header img{width:104px;height:104px;border-radius:24px} h1{margin:14px 0 6px;font-size:2rem}
+  header p{margin:0 auto;max-width:560px;color:#D2E6E8;font-size:1.1rem}
+  .btns{margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600}
+  .p{background:var(--a);color:#1C2530} .s{background:transparent;color:#fff;border:2px solid #D2E6E8}
+  main{max-width:960px;margin:0 auto;padding:40px 20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:#fff;border:1px solid #E1E5EA;border-radius:16px;padding:20px}
+  .card h3{margin:0 0 6px;color:var(--b)} .card p{margin:0;color:var(--m)}
+  .shots{display:flex;gap:16px;overflow-x:auto;padding:24px 0} .shots img{height:420px;border-radius:16px;border:1px solid #E1E5EA}
+  footer{text-align:center;color:var(--m);padding:32px 20px;font-size:.9rem} footer a{color:var(--b)}
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="Chat2Mail icon">
+  <h1>Chat2Mail</h1>
+  <p>Forward WhatsApp and WhatsApp Business messages to email automatically, by rules, through your own Gmail, Outlook or company mail account. Free and open source.</p>
+  <div class="btns">
+    <a class="btn p" href="https://play.google.com/store/apps/details?id=com.quantumbilling.chat2mail">Google Play</a>
+    <a class="btn s" href="https://github.com/codejq/chat2mail-android">Source code</a>
+  </div>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><h3>Smart rules</h3><p>From a contact, in a group, message contains words, only messages with links, personal or group chats – each rule to its own email.</p></div>
+    <div class="card"><h3>Easy email setup</h3><p>Gmail, Outlook, Yahoo, Zoho or any SMTP server, with a test email.</p></div>
+    <div class="card"><h3>Battery friendly</h3><p>No background service: Android wakes the app only when a notification arrives. Offline messages wait and retry.</p></div>
+    <div class="card"><h3>Private &amp; open source</h3><p>Reads only WhatsApp notifications. Messages go straight from your phone to your email. MIT licensed.</p></div>
+  </div>
+  <div class="shots" id="shots"></div>
+</main>
+<footer>Not affiliated with WhatsApp or Meta. © Quantum Billing, LLC (quantum-billing.com) · <a href="privacy.html">Privacy policy</a> · <a href="mailto:mali@qb-solutions.us">mali@qb-solutions.us</a></footer>
+<script>
+  ['01','02','03','04'].forEach(n=>{const i=new Image();i.src='screenshots/'+n+'.png';i.alt='Screenshot';i.onload=()=>document.getElementById('shots').appendChild(i)});
+</script>
+</body>
+</html>

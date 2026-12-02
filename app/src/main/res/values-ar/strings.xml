@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chat2Mail</string>
+    <string name="tagline">تحويل رسائل واتساب إلى البريد حسب القواعد</string>
+    <string name="menu">القائمة</string>
+    <string name="status_on">التحويل يعمل</string>
+    <string name="status_off">التحويل متوقف</string>
+    <string name="status_on_text">تُرسل رسائل واتساب المطابقة إلى بريدك تلقائيًا.</string>
+    <string name="status_off_text">فعّل الخيار لبدء تحويل الرسائل.</string>
+    <string name="status_need_account">أعدّ حساب البريد أولًا.</string>
+    <string name="email_account">حساب البريد</string>
+    <string name="account_none">لم يتم الإعداد بعد. اضغط لاختيار Gmail أو Outlook أو Yahoo أو أي خادم بريد.</string>
+    <string name="account_summary">من %1$s\nإلى %2$s</string>
+    <string name="rules">قواعد التحويل</string>
+    <string name="rules_summary_all">كل الرسائل تُرسل إلى بريدك · %1$d قواعد</string>
+    <string name="rules_summary_rules">الرسائل المطابقة للقواعد فقط · %1$d قواعد</string>
+    <string name="log">النشاط</string>
+    <string name="log_summary">%1$d مُرسلة · %2$d بالانتظار · %3$d فشلت</string>
+    <string name="home_note">يقرأ التطبيق إشعارات واتساب وواتساب للأعمال فقط وأثناء تفعيل التحويل فقط. تُرسل الرسائل مباشرة من جوالك عبر حساب بريدك أنت. بدون خوادم لنا أو إعلانات أو تتبع. غير تابع لواتساب أو Meta.</string>
+
+    <string name="disclosure_title">السماح للتطبيق بقراءة إشعارات واتساب</string>
+    <string name="disclosure_text">لتحويل الرسائل يحتاج التطبيق إلى «الوصول إلى الإشعارات». يقرأ مرسل الرسالة واسم المجموعة والنص من إشعارات واتساب وواتساب للأعمال التي تصلك من الآن فصاعدًا (ويتجاهل التطبيقات الأخرى)، ويطابقها مع قواعدك، ويرسل الرسائل المطابقة بالبريد إلى العناوين التي تختارها عبر حساب بريدك.\n\nلا تُرسل الرسائل إلينا ولا إلى أي طرف آخر ولا تُستخدم للإعلانات. يمكنك إيقاف التحويل أو إلغاء الوصول في أي وقت.</string>
+    <string name="agree">موافق وفتح الإعدادات</string>
+    <string name="not_now">ليس الآن</string>
+
+    <string name="step_provider">١. خدمة البريد</string>
+    <string name="step_login">٢. تسجيل الدخول</string>
+    <string name="step_to">٣. أين تُرسل الرسائل</string>
+    <string name="your_email">عنوان بريدك</string>
+    <string name="app_password">كلمة مرور التطبيق</string>
+    <string name="password_keep">اتركها فارغة للإبقاء على كلمة المرور المحفوظة</string>
+    <string name="send_to">الإرسال إلى البريد</string>
+    <string name="send_to_help">يمكن أن يكون العنوان نفسه. افصل بين العناوين بفاصلة.</string>
+    <string name="advanced">إعدادات الخادم</string>
+    <string name="smtp_server">خادم SMTP</string>
+    <string name="port">المنفذ</string>
+    <string name="sec_ssl">SSL</string>
+    <string name="sec_starttls">STARTTLS</string>
+    <string name="sec_none">بدون</string>
+    <string name="test_and_save">إرسال بريد تجريبي وحفظ</string>
+    <string name="testing">جارٍ إرسال بريد تجريبي…</string>
+    <string name="test_ok">تم إرسال بريد تجريبي إلى %1$s. تم الحفظ.</string>
+    <string name="test_failed">تعذّر الإرسال: %1$s</string>
+    <string name="save_anyway">حفظ على أي حال</string>
+    <string name="fill_required">يرجى تعبئة هذا الحقل</string>
+    <string name="test_subject">Chat2Mail جاهز</string>
+    <string name="test_body">هذا بريد تجريبي يؤكد أن التطبيق يستطيع الإرسال عبر حسابك. ستصلك الرسائل المحوّلة بهذا الشكل.</string>
+
+    <string name="p_gmail">Gmail</string>
+    <string name="p_outlook">Outlook / Hotmail</string>
+    <string name="p_yahoo">Yahoo</string>
+    <string name="p_zoho">Zoho</string>
+    <string name="p_other">أخرى</string>
+    <string name="hint_gmail">يحتاج Gmail إلى <b>كلمة مرور تطبيق</b> وليس كلمة المرور العادية:\n١. فعّل التحقق بخطوتين في حساب Google.\n٢. افتح «كلمات مرور التطبيقات» وأنشئ واحدة باسم Chat2Mail.\n٣. الصق كلمة المرور المكوّنة من 16 حرفًا هنا.</string>
+    <string name="hint_outlook">استخدم عنوان Outlook.com أو Hotmail. إذا كان التحقق بخطوتين مفعّلًا فأنشئ <b>كلمة مرور تطبيق</b> من إعدادات أمان حساب Microsoft.</string>
+    <string name="hint_yahoo">يحتاج Yahoo إلى <b>كلمة مرور تطبيق</b>: أمان الحساب ← إنشاء كلمة مرور تطبيق، ثم الصقها هنا.</string>
+    <string name="hint_zoho">استخدم عنوان Zoho Mail. إذا كانت المصادقة الثنائية مفعّلة فأنشئ <b>كلمة مرور خاصة بالتطبيق</b>.</string>
+    <string name="hint_other">أدخل إعدادات SMTP الخاصة بمزوّد بريدك في «إعدادات الخادم». اسأل مزوّد البريد أو فريق تقنية المعلومات إن لم تكن متأكدًا.</string>
+    <string name="link_gmail">فتح كلمات مرور تطبيقات Google</string>
+    <string name="link_outlook">فتح إعدادات أمان Microsoft</string>
+    <string name="link_yahoo">فتح أمان حساب Yahoo</string>
+    <string name="link_zoho">فتح أمان Zoho</string>
+
+    <string name="rules_intro">ترسل القواعد الرسائل المطابقة إلى بريد محدد. يجب أن تتحقق كل الشروط المعبأة، وافصل البدائل بفاصلة. قد تطابق الرسالة عدة قواعد.</string>
+    <string name="forward_all">إرسال الرسائل غير المطابقة لأي قاعدة إلى بريدي</string>
+    <string name="add_rule">إضافة قاعدة</string>
+    <string name="no_rules">لا توجد قواعد بعد.</string>
+    <string name="rule_name">اسم القاعدة (مثل: الطلبات)</string>
+    <string name="rule_sender">من جهة الاتصال (الاسم أو الرقم يحتوي)</string>
+    <string name="rule_text">الرسالة تحتوي</string>
+    <string name="rule_email">الإرسال إلى البريد</string>
+    <string name="rule_help">مثال: في مجموعة «المبيعات» + الرسالة تحتوي «طلب، فاتورة» ← orders@company.com</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+
+    <string name="log_intro">تُحفظ آخر الرسائل المحوّلة على هذا الجهاز فقط (آخر 300).</string>
+    <string name="no_log">لم يتم تحويل أي رسالة بعد.</string>
+    <string name="retry_failed">إعادة محاولة الرسائل الفاشلة</string>
+    <string name="clear_log">مسح النشاط</string>
+    <string name="st_sent">أُرسلت</string>
+    <string name="st_pending">بالانتظار</string>
+    <string name="st_failed">فشلت</string>
+    <string name="to_line">إلى %1$s · %2$s</string>
+
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="mail_subject">%1$s: %2$s</string>
+    <string name="mail_footer">حُوّلت بواسطة Chat2Mail · %1$s · %2$s · %3$s</string>
+    <string name="err_no_account">لم يتم إعداد حساب البريد</string>
+    <string name="find_in_list">ابحث عن Chat2Mail في القائمة واسمح بالوصول</string>
+    <string name="app_whatsapp">قراءة واتساب</string>
+    <string name="app_business">قراءة واتساب للأعمال</string>
+    <string name="rule_group">في المجموعة (اسم المجموعة يحتوي)</string>
+    <string name="rule_link">الرسائل التي تحتوي رابطًا فقط</string>
+    <string name="chat_any">أي محادثة</string>
+    <string name="chat_personal">المحادثات الفردية</string>
+    <string name="chat_group">المجموعات</string>
+    <string name="edit_rule">تعديل القاعدة</string>
+    <string name="d_from">من «%1$s»</string>
+    <string name="d_group">مجموعة «%1$s»</string>
+    <string name="d_text">يحتوي «%1$s»</string>
+    <string name="d_link">يحتوي رابطًا</string>
+    <string name="d_all">كل الرسائل</string>
+</resources>

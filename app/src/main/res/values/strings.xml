@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chat2Mail</string>
+    <string name="tagline">Forward WhatsApp messages to email by rules</string>
+    <string name="menu">Menu</string>
+    <string name="status_on">Forwarding is on</string>
+    <string name="status_off">Forwarding is off</string>
+    <string name="status_on_text">Matching WhatsApp messages are emailed automatically.</string>
+    <string name="status_off_text">Turn on to start forwarding chat messages.</string>
+    <string name="status_need_account">Set up your email account first.</string>
+    <string name="email_account">Email account</string>
+    <string name="account_none">Not set up yet. Tap to choose Gmail, Outlook, Yahoo or any email server.</string>
+    <string name="account_summary">From %1$s\nTo %2$s</string>
+    <string name="rules">Forwarding rules</string>
+    <string name="rules_summary_all">Everything goes to your email · %1$d rules</string>
+    <string name="rules_summary_rules">Only messages that match a rule · %1$d rules</string>
+    <string name="log">Activity</string>
+    <string name="log_summary">%1$d sent · %2$d waiting · %3$d failed</string>
+    <string name="home_note">Chat2Mail reads only WhatsApp and WhatsApp Business notifications, only while forwarding is on. Messages go straight from your phone to your own email account. No servers of ours, no ads, no tracking. Not affiliated with WhatsApp or Meta.</string>
+
+    <string name="disclosure_title">Allow Chat2Mail to read WhatsApp notifications</string>
+    <string name="disclosure_text">To forward messages, Chat2Mail needs Notification access. It reads the sender, group name and text of WhatsApp and WhatsApp Business notifications you receive from now on (other apps are ignored), checks them against your rules, and emails matching messages to the address(es) you choose through your own email account.\n\nMessages are not sent to us or to anyone else and are not used for ads. You can turn forwarding off or remove the access at any time.</string>
+    <string name="agree">Agree and open settings</string>
+    <string name="not_now">Not now</string>
+
+    <string name="step_provider">1. Your email service</string>
+    <string name="step_login">2. Sign in</string>
+    <string name="step_to">3. Where to send the messages</string>
+    <string name="your_email">Your email address</string>
+    <string name="app_password">App password</string>
+    <string name="password_keep">Leave empty to keep the saved password</string>
+    <string name="send_to">Send to email</string>
+    <string name="send_to_help">Can be the same address. Separate several with commas.</string>
+    <string name="advanced">Server settings</string>
+    <string name="smtp_server">SMTP server</string>
+    <string name="port">Port</string>
+    <string name="sec_ssl">SSL</string>
+    <string name="sec_starttls">STARTTLS</string>
+    <string name="sec_none">None</string>
+    <string name="test_and_save">Send test email and save</string>
+    <string name="testing">Sending a test email…</string>
+    <string name="test_ok">Test email sent to %1$s. Saved.</string>
+    <string name="test_failed">Could not send: %1$s</string>
+    <string name="save_anyway">Save anyway</string>
+    <string name="fill_required">Please fill in this field</string>
+    <string name="test_subject">Chat2Mail is ready</string>
+    <string name="test_body">This test email confirms that Chat2Mail can send through your account. Forwarded messages will arrive like this.</string>
+
+    <string name="p_gmail">Gmail</string>
+    <string name="p_outlook">Outlook / Hotmail</string>
+    <string name="p_yahoo">Yahoo</string>
+    <string name="p_zoho">Zoho</string>
+    <string name="p_other">Other</string>
+    <string name="hint_gmail">Gmail needs an <b>App password</b>, not your normal password:\n1. Turn on 2-Step Verification in your Google Account.\n2. Open App passwords, create one named "Chat2Mail".\n3. Paste the 16-letter password here.</string>
+    <string name="hint_outlook">Use your Outlook.com / Hotmail address. If 2-step verification is on, create an <b>App password</b> in your Microsoft account security settings and use it here.</string>
+    <string name="hint_yahoo">Yahoo needs an <b>App password</b>: Account security → Generate app password, then paste it here.</string>
+    <string name="hint_zoho">Use your Zoho Mail address. If two-factor authentication is on, create an <b>application-specific password</b> and use it here.</string>
+    <string name="hint_other">Enter your provider\'s SMTP settings under Server settings. Ask your email provider or IT team if unsure.</string>
+    <string name="link_gmail">Open Google App passwords</string>
+    <string name="link_outlook">Open Microsoft security settings</string>
+    <string name="link_yahoo">Open Yahoo account security</string>
+    <string name="link_zoho">Open Zoho security</string>
+
+    <string name="rules_intro">Rules send matching messages to a specific email. Every filled-in condition must match; separate alternatives with commas. A message can match several rules.</string>
+    <string name="forward_all">Send messages that match no rule to my email</string>
+    <string name="add_rule">Add rule</string>
+    <string name="no_rules">No rules yet.</string>
+    <string name="rule_name">Rule name (e.g. Orders)</string>
+    <string name="rule_sender">From contact (name or number contains)</string>
+    <string name="rule_text">Message contains</string>
+    <string name="rule_email">Send to email</string>
+    <string name="rule_help">Example: In group "Sales" + message contains "order, invoice" → orders@company.com</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <string name="log_intro">Recent forwarded messages are kept on this device only (last 300).</string>
+    <string name="no_log">Nothing forwarded yet.</string>
+    <string name="retry_failed">Retry failed messages</string>
+    <string name="clear_log">Clear activity</string>
+    <string name="st_sent">Sent</string>
+    <string name="st_pending">Waiting</string>
+    <string name="st_failed">Failed</string>
+    <string name="to_line">To %1$s · %2$s</string>
+
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="mail_subject">%1$s: %2$s</string>
+    <string name="mail_footer">Forwarded by Chat2Mail · %1$s · %2$s · %3$s</string>
+    <string name="err_no_account">Email account not set up</string>
+    <string name="find_in_list">Find Chat2Mail in the list and allow access</string>
+    <string name="app_whatsapp">Read WhatsApp</string>
+    <string name="app_business">Read WhatsApp Business</string>
+    <string name="rule_group">In group (group name contains)</string>
+    <string name="rule_link">Only messages with a link</string>
+    <string name="chat_any">Any chat</string>
+    <string name="chat_personal">Personal chats</string>
+    <string name="chat_group">Groups</string>
+    <string name="edit_rule">Edit rule</string>
+    <string name="d_from">from "%1$s"</string>
+    <string name="d_group">group "%1$s"</string>
+    <string name="d_text">contains "%1$s"</string>
+    <string name="d_link">has a link</string>
+    <string name="d_all">All messages</string>
+</resources>
