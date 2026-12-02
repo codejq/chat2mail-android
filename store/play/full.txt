@@ -1,0 +1,26 @@
+Chat2Mail forwards your WhatsApp and WhatsApp Business messages to email – automatically, by rules, through your own email account.
+
+🔀 Smart rules
+Each rule can combine:
+• Chat type – personal chats or groups
+• From a contact (name or number)
+• In a group (group name)
+• Message contains words
+• Only messages with a link
+Send each rule to its own email address – orders to sales@, a client to their account manager, links to your reading list.
+
+📧 Easy email setup
+Gmail, Outlook / Hotmail, Yahoo, Zoho or any SMTP server, with a test email. Set a sender name and optionally number each subject ([#1], [#2] …) so Gmail shows every message separately.
+
+🔋 Battery friendly
+No background service. Android wakes the app only when a notification arrives; emails wait for the network and retry automatically.
+
+🔒 Private & open source
+• Reads only WhatsApp and WhatsApp Business notifications – every other app is ignored.
+• Messages go straight from your phone to your own email provider – never to us.
+• No ads, no tracking. Password encrypted on the device.
+• Free and open source (MIT): github.com/codejq/chat2mail-android
+
+How it works: Chat2Mail uses Android's notification access to read the message text that WhatsApp shows in its notifications. Muted chats, or messages you read before the notification appears, can't be forwarded.
+
+Chat2Mail is an independent app and is not affiliated with, endorsed or sponsored by WhatsApp LLC or Meta Platforms, Inc.

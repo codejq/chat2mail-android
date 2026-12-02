@@ -1,0 +1,1 @@
+Forward WhatsApp messages to email by rules: contact, group, words or links
