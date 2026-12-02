@@ -22,6 +22,8 @@ $UI tap-text "Other"; sleep 1
 $UI tap-id user; type_ "office@example.com"
 $UI tap-id pass; type_ "app-password"
 $UI tap-id to; type_ "office@example.com"
+$UI tap-id fromName; type_ "Office Phone"
+$UI tap-id numbered
 $UI tap-id host; type_ "10.0.2.2"
 $UI tap-id port; for i in 1 2 3 4 5; do adb shell input keyevent KEYCODE_DEL; done; type_ "2525"
 adb shell input swipe 540 1700 540 700 300; sleep 1

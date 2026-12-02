@@ -101,4 +101,8 @@
     <string name="d_text">يحتوي «%1$s»</string>
     <string name="d_link">يحتوي رابطًا</string>
     <string name="d_all">كل الرسائل</string>
+    <string name="from_name">اسم المرسل (اختياري)</string>
+    <string name="from_name_help">يظهر كاسم المرسل في صندوق بريدك، مثل «رسائل المكتب».</string>
+    <string name="numbered">ترقيم عنوان كل رسالة</string>
+    <string name="numbered_help">يضيف [#1] و[#2] … حتى [#5000] ثم يبدأ من جديد، حتى يعرض Gmail كل رسالة منفصلة بدل تجميعها.</string>
 </resources>
